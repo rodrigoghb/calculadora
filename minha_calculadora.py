@@ -4,6 +4,9 @@ def soma(a, b):
 def subtracao(a, b):
     return a - b
 
+def multiplicacao(a,b):
+    return a * b
+
 def main():
     x = int(input('x? '))
     y = int(input('y? '))
@@ -13,5 +16,8 @@ def main():
 
     sub = subtracao(x,y)
     print(f'subtracao = {sub}')
+
+    multi = multiplicacao(x,y)
+    print(f'multiplicacao = {multi}')
 
 main()
