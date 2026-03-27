@@ -12,7 +12,7 @@ def main():
     y = int(input('y? '))
 
     sum = soma(x, y)
-    print(f'soma = {sum}')
+    print(f'desgraça online games = {sum}')
 
     sub = subtracao(x,y)
     print(f'subtracao = {sub}')
