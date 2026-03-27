@@ -18,6 +18,6 @@ def main():
     print(f'bostas e merdas = {sub}')
 
     multi = multiplicacao(x,y)
-    print(f'multiplicacao = {multi}')
+    print(f'penisssssssss = {multi}')
 
 main()
